@@ -4,7 +4,7 @@ const glados = async () => {
   const cookies =  String(process.env.GLADOS).split('\n')
   for (let i = 0 ;i<cookies.length;i++) {
     const specCookie =  "gld:accts=gld_feb3279610091782399a9ea8d39ee8d2899aaf56c3ea983e; gld:accts.sig=2RGmdG-tPr-FwXd3d3o61yQCi5o; gld:sess=gld_feb3279610091782399a9ea8d39ee8d2899aaf56c3ea983e; gld:sess.sig=FSs75bciW-y1mLkPw4Jqwuk0Dxc"
-    const cookie =  i == 2  ？ specCookie : cookies[i]
+    const cookie = i === 2 ? specCookie: cookies[i]
     if (!cookie) continue
     try {
       const DOMAIN =  i == 2 ? "glados.cloud" : "railgun.info"
