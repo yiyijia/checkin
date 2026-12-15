@@ -7,7 +7,7 @@ const glados = async () => {
     const cookie = i === 2 ? specCookie: cookies[i]
     if (!cookie) continue
     try {
-      const DOMAIN =  i == 2 ? "glados.cloud" : "railgun.info"
+      const DOMAIN =  "railgun.info"
       const HOST = 'https://'+DOMAIN
       const common = {
         'cookie': cookie,
