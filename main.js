@@ -3,7 +3,7 @@ const glados = async () => {
   if (!process.env.GLADOS) return
   const cookies =  String(process.env.GLADOS).split('\n')
   for (let i = 0 ;i<cookies.length;i++) {
-    const specCookie =  "gld:accts=gld_feb3279610091782399a9ea8d39ee8d2899aaf56c3ea983e; gld:accts.sig=2RGmdG-tPr-FwXd3d3o61yQCi5o; gld:sess=gld_feb3279610091782399a9ea8d39ee8d2899aaf56c3ea983e; gld:sess.sig=FSs75bciW-y1mLkPw4Jqwuk0Dxc"
+    const specCookie =  "koa:sess=eyJ1c2VySWQiOjU2NDQ2LCJfZXhwaXJlIjoxODE3NTU3MDYzMzk4LCJfbWF4QWdlIjoyNTkyMDAwMDAwMH0=; koa:sess.sig=7FJIZzSoxVy1z3fekuBjiG26miQ"
     const cookie = i === 2 ? specCookie: cookies[i]
     if (!cookie) continue
     try {
